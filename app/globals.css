@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  /* Ink & Bloom palette */
+  --background: #f7f0e2;
+  --paper: #fcf7ec;
+  --foreground: #1c1a17;
+  --ink-soft: #5b544a;
+  --accent: #d98aa3;
+  --accent-soft: #e8a7bb;
+  --accent-deep: #b5647e;
+  --leaf: #8aa678;
+  --gold: #e7c98f;
+  --line: rgba(28, 26, 23, 0.14);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-paper: var(--paper);
+  --color-foreground: var(--foreground);
+  --color-ink-soft: var(--ink-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-deep: var(--accent-deep);
+  --color-leaf: var(--leaf);
+  --color-gold: var(--gold);
+  --font-display: var(--font-shippori);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.font-display {
+  font-family: var(--font-shippori), ui-serif, Georgia, serif;
+}
+
+/* washi paper texture */
+.paper-surface {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.55) 0 1.2px, transparent 1.4px),
+    radial-gradient(circle at 68% 68%, rgba(28, 26, 23, 0.03) 0 1px, transparent 1.2px),
+    linear-gradient(160deg, rgba(217, 138, 163, 0.05), rgba(138, 166, 120, 0.05));
+  background-size: 26px 26px, 34px 34px, 100% 100%;
+}
+
+/* soft ink-wash glow */
+.ink-wash::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(46% 40% at 14% 16%, rgba(217, 138, 163, 0.16), transparent 70%),
+    radial-gradient(40% 40% at 86% 12%, rgba(138, 166, 120, 0.14), transparent 72%),
+    radial-gradient(38% 36% at 60% 88%, rgba(231, 201, 143, 0.16), transparent 70%);
+  pointer-events: none;
+}
+
+.soft-shadow {
+  box-shadow: 0 24px 70px rgba(80, 40, 52, 0.1);
+}
+
+.ink-border {
+  border: 1px solid var(--line);
+}
+
+/* ink underline reveal */
+@keyframes ink-draw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -14px, 0) rotate(2deg); }
+}
+
+.animate-drift {
+  animation: drift 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
