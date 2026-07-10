@@ -30,14 +30,15 @@ export function Work() {
                 className="group block h-full overflow-hidden rounded-[1.5rem] border border-foreground/10 bg-paper/75 soft-shadow transition-transform duration-300 hover:-translate-y-2"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-background">
-                  <div className="absolute left-4 right-4 top-5 h-8 rounded-full border border-foreground/10 bg-paper/80" />
-                  <div className="absolute left-6 top-14 h-20 w-28 rounded-2xl bg-accent/16 transition-transform duration-500 group-hover:translate-x-3 group-hover:-rotate-3" />
-                  <div className="absolute right-6 top-16 h-24 w-20 rounded-full bg-accent-soft/20 transition-transform duration-500 group-hover:-translate-x-3 group-hover:rotate-6" />
-                  <div className="absolute bottom-6 left-6 right-6 grid gap-2">
-                    <div className="h-3 rounded-full bg-foreground/18" />
-                    <div className="h-3 w-2/3 rounded-full bg-foreground/12" />
-                  </div>
-                  <span className="absolute left-5 top-6 text-xs font-medium text-ink-soft">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={project.image}
+                    alt={`${project.title} — live demo preview`}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-foreground/35 via-transparent to-transparent" />
+                  <span className="absolute left-5 top-5 rounded-full bg-paper/80 px-3 py-1 text-xs font-medium text-ink-soft backdrop-blur">
                     {project.niche}
                   </span>
                 </div>

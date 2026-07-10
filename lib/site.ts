@@ -82,18 +82,21 @@ export const site = {
       niche: "Dentistry · Bandra",
       note: "Live demo — before/after slider, 3D scan & booking form.",
       href: "https://dental-demo-orpin.vercel.app/",
+      image: "/work/dental.png",
     },
     {
       title: "Saffron & Steam",
       niche: "Cafe · Bandra",
       note: "Live animated café demo — interactive brew lab & 3D cup.",
       href: "https://caffe-demo.vercel.app/",
+      image: "/work/cafe.png",
     },
     {
       title: "Aanya Spa & Wellness",
       niche: "Spa · Juhu",
       note: "Live demo — treatments, rituals & WhatsApp booking.",
       href: "https://spa-demo-lyart.vercel.app/",
+      image: "/work/spa.png",
     },
   ],
   process: [
