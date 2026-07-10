@@ -29,16 +29,15 @@ export function Work() {
                 href={project.href}
                 className="group block h-full overflow-hidden rounded-[1.5rem] border border-foreground/10 bg-paper/75 soft-shadow transition-transform duration-300 hover:-translate-y-2"
               >
-                <div className="relative aspect-[4/3] overflow-hidden bg-background">
+                <div className="relative aspect-[4/3] overflow-hidden bg-paper">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={project.image}
                     alt={`${project.title} — live demo preview`}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    className="h-full w-full object-contain p-3 transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-foreground/35 via-transparent to-transparent" />
-                  <span className="absolute left-5 top-5 rounded-full bg-paper/80 px-3 py-1 text-xs font-medium text-ink-soft backdrop-blur">
+                  <span className="absolute left-5 top-5 rounded-full bg-paper/85 px-3 py-1 text-xs font-medium text-ink-soft shadow-sm backdrop-blur">
                     {project.niche}
                   </span>
                 </div>
