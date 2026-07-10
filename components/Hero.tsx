@@ -88,9 +88,6 @@ export function Hero() {
           transition={{ delay: 2, duration: 1.2 }}
           className="absolute bottom-28 flex flex-col items-center gap-2"
         >
-          <span className="font-display text-sm italic text-ink-soft">
-            {site.hero.scrollCue}
-          </span>
           <motion.span
             className="h-8 w-px bg-gradient-to-b from-accent to-transparent"
             animate={{ scaleY: [0.4, 1, 0.4], opacity: [0.4, 1, 0.4] }}

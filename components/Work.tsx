@@ -19,7 +19,7 @@ export function Work() {
         <InkUnderline className="mt-3 h-[3px] w-32" />
         <p className="mt-4 max-w-xl text-pretty leading-7 text-ink-soft">
           A few demo sites built to show the kind of result local businesses
-          get. Live previews coming as the demos go live.
+          get. Tap any card to explore the live preview.
         </p>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">

@@ -27,7 +27,7 @@ export const site = {
   hero: {
     eyebrow: "Freelance Web Developer · Mumbai",
     headline: "The wind turns the page. Your site begins to bloom.",
-    sub: "I design bright, animation-rich websites for clinics, cafes, salons and shops — calm, fast, mobile-first pages that help local businesses grow.",
+    sub: "I design bright, animation-rich websites for clinics, cafes, spas and shops — calm, fast, mobile-first pages that help local businesses grow.",
     ctaPrimary: { label: "Begin the bloom", href: "#contact" },
     ctaSecondary: { label: "WhatsApp me", href: "https://wa.me/919155165504" },
     scrollCue: "scroll, and the petals let go",
@@ -78,22 +78,22 @@ export const site = {
   ] as Service[],
   work: [
     {
-      title: "Dental Clinic",
-      niche: "Healthcare",
-      note: "Animated demo — preview coming soon.",
-      href: "#",
+      title: "Pearl Dental Studio",
+      niche: "Dentistry · Bandra",
+      note: "Live demo — before/after slider, 3D scan & booking form.",
+      href: "https://dental-demo-orpin.vercel.app/",
     },
     {
-      title: "Cafe & Bistro",
-      niche: "Food & Drink",
-      note: "Animated demo — preview coming soon.",
-      href: "#",
+      title: "Saffron & Steam",
+      niche: "Cafe · Bandra",
+      note: "Live animated café demo — interactive brew lab & 3D cup.",
+      href: "https://caffe-demo.vercel.app/",
     },
     {
-      title: "Salon & Spa",
-      niche: "Beauty",
-      note: "Animated demo — preview coming soon.",
-      href: "#",
+      title: "Aanya Spa & Wellness",
+      niche: "Spa · Juhu",
+      note: "Live demo — treatments, rituals & WhatsApp booking.",
+      href: "https://spa-demo-lyart.vercel.app/",
     },
   ],
   process: [
