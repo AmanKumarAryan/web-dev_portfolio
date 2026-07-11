@@ -20,7 +20,7 @@ export type Plan = {
 };
 
 export const site = {
-  brand: "Aryan Dev",
+  brand: "Bloom Web Studio",
   role: "Web Developer for Local Businesses",
   tagline:
     "Ink & Bloom — websites with crafted motion for local businesses.",
