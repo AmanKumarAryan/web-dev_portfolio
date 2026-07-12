@@ -85,15 +85,24 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 2, duration: 1.2 }}
-          className="absolute bottom-28 flex flex-col items-center gap-2"
+          transition={{ delay: 1.5, duration: 1 }}
+          className="absolute bottom-10 flex flex-col items-center gap-1"
         >
-          <motion.span
-            className="h-8 w-px bg-gradient-to-b from-accent to-transparent"
-            animate={{ scaleY: [0.4, 1, 0.4], opacity: [0.4, 1, 0.4] }}
-            transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
-            style={{ transformOrigin: "top" }}
-          />
+          <span className="text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-ink-soft/50">
+            Scroll
+          </span>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+            className="text-ink-soft/50 animate-bounce"
+          >
+            <path d="M5 8l5 5 5-5" />
+          </svg>
         </motion.div>
       </div>
     </section>
