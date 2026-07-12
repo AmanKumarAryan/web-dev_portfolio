@@ -103,14 +103,14 @@ export const site = {
       niche: "SaaS Platform",
       note: "Black & white product landing — dashboard mock, ROI calculator, integrations.",
       href: "https://showcase-saas.vercel.app/",
-      image: "/work/monochrome.svg",
+      image: "/work/monochrome.png",
     },
     {
       title: "System Zero",
       niche: "AI / Cybersecurity",
       note: "Editorial security site — live scan terminal, attack map, risk gauge.",
       href: "https://showcase-ai-iota.vercel.app/",
-      image: "/work/systemzero.svg",
+      image: "/work/systemzero.png",
     },
   ],
   process: [
