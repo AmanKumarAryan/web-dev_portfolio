@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0a0a0a"/>
+  <rect x="40" y="40" width="720" height="520" rx="18" fill="#111113" stroke="#27272a"/>
+  <path d="M40 58 a18 18 0 0 1 18 -18 h684 a18 18 0 0 1 18 18 v30 h-720 z" fill="#18181b"/>
+  <circle cx="72" cy="63" r="6" fill="#3f3f46"/>
+  <circle cx="92" cy="63" r="6" fill="#3f3f46"/>
+  <circle cx="112" cy="63" r="6" fill="#3f3f46"/>
+  <rect x="320" y="55" width="160" height="16" rx="8" fill="#27272a"/>
+  <text x="400" y="300" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#fafafa" letter-spacing="-1">MonochromeHQ</text>
+  <text x="400" y="338" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#a1a1aa">SaaS Platform — black &amp; white showcase</text>
+  <text x="400" y="505" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#52525b">live preview · coming soon</text>
+</svg>

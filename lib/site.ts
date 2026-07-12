@@ -98,6 +98,20 @@ export const site = {
       href: "https://spa-demo-lyart.vercel.app/",
       image: "/work/spa.png",
     },
+    {
+      title: "MonochromeHQ",
+      niche: "SaaS Platform",
+      note: "Black & white product landing — dashboard mock, ROI calculator, integrations.",
+      href: "https://github.com/AmanKumarAryan/showcase-saas",
+      image: "/work/monochrome.svg",
+    },
+    {
+      title: "System Zero",
+      niche: "AI / Cybersecurity",
+      note: "Editorial security site — live scan terminal, attack map, risk gauge.",
+      href: "https://github.com/AmanKumarAryan/showcase-ai",
+      image: "/work/systemzero.svg",
+    },
   ],
   process: [
     {
